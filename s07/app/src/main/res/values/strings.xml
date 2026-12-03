@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">s07</string>
+    <string name="deschide">Deschide vremea</string>
+    <string name="hintoras">Ex: Bucuresti</string>
+    <string name="cauta_vremea">Cauta vremea</string>
+    <string name="introdu_oras">Introdu un oras!</string>
+    <string name="oras_negasit">Orasul nu a fost gasit.</string>
+    <string name="eroare_generica">Eroare: %1$s</string>
+    <string name="cheie_oras">Cheie oras: %1$s</string>
+    <string name="linie_zi">Data: %1$s | Min: %2$s°C | Max: %3$s°C</string>
+    <string name="meniu_vreme">Vremea</string>
+    <string name="meniu_iesire">Iesire</string>
+
+    <string-array name="zile">
+        <item>1 zi</item>
+        <item>5 zile</item>
+    </string-array>
+</resources>

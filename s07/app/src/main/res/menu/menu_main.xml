@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mihaluta_alexandra_meniu_vreme"
+        android:title="@string/meniu_vreme" />
+
+    <item
+        android:id="@+id/mihaluta_alexandra_meniu_iesire"
+        android:title="@string/meniu_iesire" />
+
+</menu>
